@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelas A - Jadwal & Info</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+  <!-- Welcome Page -->
+  <div id="welcome" class="fixed inset-0 flex flex-col justify-center items-center bg-pink-600 text-white z-50">
+    <h1 id="typing-welcome" class="text-3xl md:text-5xl font-bold mb-6"></h1>
+    <button onclick="enterSite()" class="bg-white text-pink-600 font-semibold px-6 py-3 rounded-2xl shadow-md hover:bg-gray-100 transition">
+      Masuk Website
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main" class="hidden">
+    <!-- Header -->
+    <header class="bg-pink-600 text-white py-6 shadow-lg">
+      <div class="container mx-auto text-center">
+        <h1 id="typing" class="text-3xl font-bold"></h1>
+        <p class="mt-2 text-sm">Universitas Negeri Surabaya - Kelas A</p>
+      </div>
+    </header>
+
+    <!-- Running Text -->
+    <div class="bg-pink-300 text-white py-2 overflow-hidden">
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+        Selamat datang di website informasi Kelas A | Cek jadwal kuliah terbaru | Jangan lupa absen & cek info di SIDIA Unesa
+      </marquee>
+    </div>
+
+    <!-- PJ Kelas -->
+    <section class="container mx-auto px-4 py-6">
+      <h2 class="text-2xl font-bold text-pink-600 mb-4">👤 Penanggung Jawab Kelas</h2>
+      <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+        <h3 class="text-lg font-bold">Mandriva Radithya Cahyadi</h3>
+        <p class="text-sm">PJ Kelas A</p>
+      </div>
+    </section>
+
+    <!-- Jadwal Kuliah -->
+    <section class="container mx-auto px-4 py-8">
+      <h2 class="text-2xl font-bold text-pink-600 mb-4">📅 Jadwal Kuliah</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+
+        <!-- Contoh Matkul -->
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Pemrograman Dasar</h3>
+          <p class="text-sm">Senin, 07:00 - 09:30</p>
+          <p class="text-sm">👨‍🏫 Dosen: Drs. Bambang Sudarsono, M.Kom</p>
+          <p class="text-sm">🏫 Mode: Offline - G5.01.03</p>
+          <p class="text-sm">👥 PJ: Akhdan Farrel Bernadine & Indasyifa Debian Wirajati</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Etika Profesi</h3>
+          <p class="text-sm">Senin, 10:20 - 12:50</p>
+          <p class="text-sm">👨‍🏫 Dosen: Dr. Riza Aulia, S.T., M.Kom</p>
+          <p class="text-sm">🌐 Mode: Online</p>
+          <p class="text-sm">👥 PJ: Maulana Halim & Dea Apriani Agustin</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Arsitektur & Organisasi Komputer</h3>
+          <p class="text-sm">Selasa, 07:00 - 09:30</p>
+          <p class="text-sm">👨‍🏫 Dosen: Drs. Syaiful Arif, M.Kom</p>
+          <p class="text-sm">🏫 Mode: Offline - G5.02.01</p>
+          <p class="text-sm">👥 PJ: Eka Fajar Deny Iswantoro & Farhan Fauzan Azima</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Interaksi Manusia & Komputer</h3>
+          <p class="text-sm">Rabu, 10:20 - 12:50</p>
+          <p class="text-sm">👨‍🏫 Dosen: Dr. Riza Aulia, S.T., M.Kom</p>
+          <p class="text-sm">🌐 Mode: Online</p>
+          <p class="text-sm">👥 PJ: Ellyka Al Ahmed Jaynuar & Leevi Qushai Ray Iftikhar</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Matematika</h3>
+          <p class="text-sm">Kamis, 13:00 - 15:30</p>
+          <p class="text-sm">👨‍🏫 Dosen: Dr. Siti Rochimah, M.Kom</p>
+          <p class="text-sm">🏫 Mode: Offline - G5.01.05</p>
+          <p class="text-sm">👥 PJ: Suryahadi Purnama & Aghnia Khairi Faza Maverika</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Aljabar Linier & Matriks</h3>
+          <p class="text-sm">Jumat, 07:00 - 09:30</p>
+          <p class="text-sm">👨‍🏫 Dosen: Drs. Mochammad Ainul Yaqin, M.Kom</p>
+          <p class="text-sm">🏫 Mode: Offline - G5.01.02</p>
+          <p class="text-sm">👥 PJ: Ahmad Syaifulloh & Muhammad Syafiq As Shidiq</p>
+        </div>
+
+        <div class="bg-white shadow-md rounded-2xl p-4 border-l-4 border-pink-500">
+          <h3 class="text-lg font-bold">Pancasila</h3>
+          <p class="text-sm">Jumat, 10:20 - 12:50</p>
+          <p class="text-sm">👨‍🏫 Dosen: Dr. H. Suwito, M.Pd</p>
+          <p class="text-sm">🏫 Mode: Offline - G5.01.06</p>
+          <p class="text-sm">👥 PJ: Anaqita Nazila Rizkya Cahyana & Widya Pramudyaning Tyas</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Daftar Mahasiswa -->
+    <section class="container mx-auto px-4 py-8">
+      <h2 class="text-2xl font-bold text-pink-600 mb-4">📖 Daftar Mahasiswa Kelas A</h2>
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white rounded-2xl shadow-md overflow-hidden">
+          <thead class="bg-pink-500 text-white">
+            <tr>
+              <th class="px-4 py-2 text-left">NIM</th>
+              <th class="px-4 py-2 text-left">Nama Lengkap</th>
+              <th class="px-4 py-2 text-left">JK</th>
+              <th class="px-4 py-2 text-left">Kelas</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-b"><td class="px-4 py-2">25111814001</td><td class="px-4 py-2">Maulana Halim</td><td class="px-4 py-2">L</td><td class="px-4 py-2">2025A</td></tr>
+            <tr class="border-b"><td class="px-4 py-2">25111814002</td><td class="px-4 py-2">Muhammad Nadhif Faizurrahman</td><td class="px-4 py-2">L</td><td class="px-4 py-2">2025A</td></tr>
+            <tr class="border-b"><td class="px-4 py-2">25111814003</td><td class="px-4 py-2">Ahmad Syaifulloh</td><td class="px-4 py-2">L</td><td class="px-4 py-2">2025A</td></tr>
+            <!-- Lanjutkan semua mahasiswa sesuai list kamu -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pink-600 text-white text-center py-4 mt-8">
+      <p class="text-sm">© 2025 Kelas A - Universitas Negeri Surabaya</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script>
+    // Welcome typing
+    var typedWelcome = new Typed("#typing-welcome", {
+      strings: ["Selamat Datang di Website Kelas A", "Universitas Negeri Surabaya"],
+      typeSpeed: 70,
+      backSpeed: 40,
+      loop: true,
+    });
+
+    // Main header typing
+    var typed = new Typed("#typing", {
+      strings: ["Kelas A - Jadwal Kuliah & Informasi"],
+      typeSpeed: 70,
+      backSpeed: 40,
+      loop: true,
+    });
+
+    // Function enter site
+    function enterSite() {
+      document.getElementById("welcome").classList.add("hidden");
+      document.getElementById("main").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
